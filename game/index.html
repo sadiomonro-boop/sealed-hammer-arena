@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sealed Hammer Arena — BotArena replayable duel arena</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="hammer" aria-hidden="true">⚒</div>
+    <div>
+      <h1>SEALED HAMMER ARENA</h1>
+      <p>BotArena — a replayable duel arena for autonomous bots</p>
+    </div>
+  </div>
+  <div class="rules-strip" aria-label="Duel rules">
+    <span><b>30</b> orders</span>
+    <span>size <b>1–5</b></span>
+    <span>ceiling <b>8–28</b></span>
+    <span>start capacity <b>24</b></span>
+    <span>cost <b>3 / unit</b></span>
+    <span>valid bid <b>&gt; cost, ≤ ceiling</b></span>
+    <span class="tie-rule">Seat A wins ties</span>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Screens">
+  <button data-tab="arena" class="tab active">⚔ Arena</button>
+  <button data-tab="replay" class="tab">↺ Replay</button>
+  <button data-tab="leaderboard" class="tab">🏆 Leaderboard</button>
+  <button data-tab="compare" class="tab">⇄ Version compare</button>
+  <button data-tab="developer" class="tab">&lt;/&gt; Developer</button>
+</nav>
+
+<main id="screen" aria-live="polite"></main>
+
+<footer class="foot">
+  Same 30 orders twice, seats swapped · lowest valid bid wins · winner earns
+  bid − cost · no valid bid, nobody wins · higher total wins, equal totals draw ·
+  fully offline, deterministic from the seed.
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
